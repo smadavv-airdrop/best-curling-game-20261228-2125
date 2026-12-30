@@ -1,0 +1,6 @@
+{
+  "name": "rink-and-stone",
+  "private": true,
+  "type": "module",
+  "description": "Rink & Stone - an overhead curling game for the browser"
+}
